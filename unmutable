@@ -1,0 +1,10 @@
+# Creating a tuple
+student = ("Lakshmi", 20, "AI & Data Science")
+
+# Accessing items
+print(student[0])   # Lakshmi
+print(student[1])   # 20
+print(student[2])   # AI & Data Science
+
+# Length of tuple
+print(len(student))  # 3
